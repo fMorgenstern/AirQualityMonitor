@@ -4,8 +4,8 @@ import random
 
 # SPI & Display Setup (angepasst für ST7735)
 #init spi, tft, blk, bme_vcc
-spi = SPI(2, baudrate=20000000, polarity=0, phase=0, sck=Pin(18), mosi=Pin(23))#, miso=Pin(12))
-tft =st7735.TFT(spi,2,4,5, [1, 2])
+spi = SPI(2, baudrate=20000000, polarity=0, phase=0, sck=Pin(4), mosi=Pin(5))#, miso=Pin(12))
+tft =st7735.TFT(spi,3,2,1, [1, 2])
 tft.initr()
 tft.rgb(True)
 tft.fill(st7735.TFT.BLACK)

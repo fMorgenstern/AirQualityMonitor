@@ -7,16 +7,16 @@ from  iaq_calc import *
 from Graph import *
 from machine import I2C
 
-blk = Pin(33, Pin.OUT)
+blk = Pin(0, Pin.OUT)
 blk.value(1)
-bme_vcc = Pin(25, Pin.OUT)
-bme_vcc.value(1)
-but = Pin(0, Pin.IN, Pin.PULL_UP)
+#bme_vcc = Pin(25, Pin.OUT)
+#bme_vcc.value(1)
+#but = Pin(0, Pin.IN, Pin.PULL_UP)
 def disp_toggle(light):
     print("GPIO 0 ist gedrückt")
     blk.value(not blk.value())
 
-but.irq(trigger=Pin.IRQ_FALLING, handler=disp_toggle)
+#but.irq(trigger=Pin.IRQ_FALLING, handler=disp_toggle)
 
 tft.rotation(1)
 # Bildschirm löschen

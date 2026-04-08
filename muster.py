@@ -3,11 +3,11 @@ from machine import Pin, SPI
 import sysfont
 from ST7735 import TFT
 import time
-import fonts as font
+#import fonts as font
 
-spi = SPI(2, baudrate=20000000, polarity=0, phase=0, sck=Pin(18), mosi=Pin(23))#, miso=Pin(12))
-tft=TFT(spi,2,4,5, [1, 1])
-blk = Pin(22, Pin.OUT)
+spi = SPI(2, baudrate=20000000, polarity=0, phase=0, sck=Pin(4), mosi=Pin(5))#, miso=Pin(12))
+tft =TFT(spi,3,2,1, [1, 2])
+blk = Pin(0, Pin.OUT)
 blk.value(1)
 tft.initr()
 tft.rgb(True)
